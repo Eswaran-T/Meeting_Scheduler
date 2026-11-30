@@ -1,5 +1,7 @@
 const { describe, it, beforeEach, afterEach } = require('node:test');
 const assert = require('node:assert/strict');
+
+process.env.SKIP_DOTENV = 'true';
 const { getConfig, validateConfig } = require('../config/env');
 
 describe('config/env', () => {
@@ -7,21 +9,47 @@ describe('config/env', () => {
   const managedKeys = [
     'APP_NAME',
     'ORGANIZATION_NAME',
+    'COMPANY_DOMAIN',
+    'ALLOWED_DOMAIN',
     'NODE_ENV',
     'PORT',
+    'DATABASE_PATH',
     'JWT_SECRET',
+    'JWT_EXPIRY',
     'ALLOWED_ORIGINS',
+    'MICROSOFT_CLIENT_ID',
+    'MICROSOFT_TENANT_ID',
     'SMTP_HOST',
     'SMTP_PORT',
+    'SMTP_SECURE',
+    'SMTP_USER',
+    'SMTP_PASSWORD',
+    'SMTP_FROM_EMAIL',
+    'SMTP_FROM_NAME',
+    'SMTP_TLS_REJECT_UNAUTHORIZED',
     'EXCHANGE_SYNC_ENABLED',
     'EXCHANGE_IMAP_HOST',
     'EXCHANGE_IMAP_PORT',
     'EXCHANGE_IMAP_USER',
     'EXCHANGE_IMAP_PASSWORD',
+    'EXCHANGE_IMAP_TLS',
+    'EXCHANGE_IMAP_TLS_REJECT_UNAUTHORIZED',
     'EXCHANGE_DEFAULT_UTC_OFFSET_MINUTES',
     'EXCHANGE_FORCE_UTC_OFFSET_MINUTES',
+    'EXCHANGE_AUTO_DELETE_PROCESSED',
+    'EXCHANGE_DELETE_PROCESSED_EMAILS',
+    'EXCHANGE_RETENTION_DAYS',
+    'EXCHANGE_CLEANUP_INTERVAL_HOURS',
     'SYNC_EVENT_RETENTION_DAYS',
     'REMINDER_DISPATCH_INTERVAL_SECONDS',
+    'REMINDER_DISPATCH_ENABLED',
+    'REMINDER_LOOKAHEAD_MINUTES',
+    'REMINDER_EMAIL_ENABLED',
+    'REMINDER_PUSH_ENABLED',
+    'FIREBASE_SERVICE_ACCOUNT_PATH',
+    'FIREBASE_PROJECT_ID',
+    'FIREBASE_CLIENT_EMAIL',
+    'FIREBASE_PRIVATE_KEY',
   ];
 
   beforeEach(() => {

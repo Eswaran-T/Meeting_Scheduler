@@ -34,7 +34,7 @@ An open-source Flutter client and self-hosted local LAN Node.js server for sched
 | **Backend (`local_backend/`)** | **Node.js 18+** (tested on **Node 24.19**) | Windows, Linux, macOS (`sql.js` WebAssembly SQLite — no C++ build tools needed) |
 | **Mail / Calendar Servers** | RFC 5545 `.ics` over **SMTP** (25/465/587) & **IMAP** (143/993) | Compatible with on-prem Exchange, hMailServer, Dovecot/Postfix; optional (`EXCHANGE_SYNC_ENABLED=false` works offline) |
 | **Flutter SDK & Dart** | Flutter **3.x**, Dart **`^3.9.2`** | Verified with `flutter analyze --no-pub`, `dart format`, and `flutter test --no-pub` |
-| **Android Client** | Android SDK, **Java 11+**, Gradle Kotlin DSL | Primary target. Firebase Google Services plugin applies **only** if `google-services.json` is present |
+| **Android Client** | Android SDK, **Java 17+**, Gradle Kotlin DSL | Primary target. Firebase Google Services plugin applies **only** if `google-services.json` is present |
 | **iOS Client** | **iOS 13.0+**, macOS with **Xcode 14+** & CocoaPods | Supported; simulator works with HTTP/localhost, APNs push requires physical device |
 | **Desktop / Web** | Windows, macOS, Linux, Web | Useful for development/UI preview; local exact-alarm/FCM native permissions only apply on mobile |
 

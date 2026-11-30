@@ -35,6 +35,8 @@ local_backend/database/*.db
 local_backend/logs/
 android/.gradle/
 android/.kotlin/
+android/build/
+android/app/build/
 android/local.properties
 **/xcuserdata/
 

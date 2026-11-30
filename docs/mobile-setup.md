@@ -7,7 +7,7 @@ This guide explains how to configure, test, and build the Flutter client (`lib/`
 ## 1. Prerequisites & Platform Compatibility
 
 - **Flutter SDK 3.x** (Dart SDK `^3.9.2`)
-- **Android:** Android SDK + **Java 11+** (Gradle Kotlin DSL with core library desugaring enabled; `com.google.gms.google-services` only activates when `android/app/google-services.json` exists, so Android builds out of the box without Firebase)
+- **Android:** Android SDK + **Java 17+** (Gradle Kotlin DSL with core library desugaring enabled; `com.google.gms.google-services` only activates when `android/app/google-services.json` exists, so Android builds out of the box without Firebase)
 - **iOS:** macOS with **Xcode 14+** and **CocoaPods** targeting **iOS 13.0+**
 - **Desktop / Web:** Supported for UI & REST testing with `--dart-define=FIREBASE_ENABLED=false` (exact alarms and FCM push APIs are mobile-only)
 - Running instance of the `local_backend` API server (see [server-setup.md](server-setup.md))

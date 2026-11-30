@@ -5,7 +5,9 @@ let envLoaded = false;
 
 function loadEnv() {
   if (!envLoaded) {
-    dotenv.config({ path: path.resolve(__dirname, '..', '.env') });
+    if (process.env.SKIP_DOTENV !== 'true') {
+      dotenv.config({ path: path.resolve(__dirname, '..', '.env') });
+    }
     envLoaded = true;
   }
 }

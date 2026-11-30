@@ -1,4 +1,4 @@
-﻿# iOS Setup Guide
+# iOS Setup Guide
 
 > **Host Requirement:** Building and signing iOS targets requires macOS with **Xcode 14+** and **CocoaPods** (`ios/Podfile` sets `platform :ios, '13.0'`).
 
